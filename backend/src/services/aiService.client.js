@@ -544,3 +544,4 @@ module.exports = {
   getAiServiceBaseUrl,
   getAiServiceTimeout
 };
+// Backend-to-AIService HTTP client timeout handling
