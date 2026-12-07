@@ -171,3 +171,4 @@ export default function useInterviewSession({
     endInterview,
   };
 }
+// Interview session submission guard and state flow
