@@ -187,3 +187,4 @@ exports.changePassword = async (req, res) => {
 };
 
 
+// Auth controller error handling refinement
