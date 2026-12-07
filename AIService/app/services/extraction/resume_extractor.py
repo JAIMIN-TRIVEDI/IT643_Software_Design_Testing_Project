@@ -50,3 +50,4 @@ Resume:
         except Exception:
             parsed_dict = json.loads(cleaned)
             return Resume.model_validate(parsed_dict)
+# Resume extraction and structured field normalization
