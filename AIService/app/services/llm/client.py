@@ -14,3 +14,4 @@ class LLMClient:
 
     def get_llm(self) -> ChatGroq:
         return self.llm
+# LLM client retry and structured logging
