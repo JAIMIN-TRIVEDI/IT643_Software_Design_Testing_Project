@@ -478,3 +478,4 @@ module.exports = {
   buildSectionWiseEvaluations,
   finalizeSessionEvaluation
 };
+// Null-safe interview scoring aggregation
