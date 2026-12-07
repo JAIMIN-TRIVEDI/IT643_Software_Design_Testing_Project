@@ -215,3 +215,4 @@ module.exports = {
   cleanConversationalFiller,
   isSemanticDuplicate
 };
+// Interview request validation rules
