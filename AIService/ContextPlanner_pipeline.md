@@ -207,3 +207,5 @@ This verifies:
 - `POST /interview/validate-context`: Pre-validates candidate profile compatibility against role and JD.
 - `POST /interview/evaluate-answer`: Evaluates candidate answer across the 5-point rubric.
 - `POST /interview/evaluate-session`: Holistic batch session evaluation scorecard.
+
+<!-- ContextPlanner pipeline integration notes -->
