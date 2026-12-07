@@ -74,3 +74,4 @@ export function useTheme() {
   return context;
 }
 
+// ThemeContext persistence cleanup
