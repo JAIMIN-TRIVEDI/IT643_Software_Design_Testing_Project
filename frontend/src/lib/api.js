@@ -412,3 +412,4 @@ export function requireAuth(redirectUrl = "/login") {
   return true;
 }
 
+// Normalized API client error handling
