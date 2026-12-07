@@ -430,3 +430,4 @@ def plan_interview_blueprint(
         },
         context_availability=context_availability,
     )
+# Adaptive difficulty thresholds: >= 8.0 step up, <= 4.5 step down
