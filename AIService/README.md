@@ -512,3 +512,5 @@ The following components are **not yet implemented** in this service and represe
 - **Schema Separation**: If new fields are added, modify `app/schemas/resume.py` or `app/schemas/jd.py` and update the corresponding extraction prompt rules.
 - **Centralized LLM Instance**: Always import `LLMClient` from `app.services.llm.client` when adding new extraction services to maintain consistent model settings.
 - **Document Processing Isolation**: Keep document I/O and text cleanup in `app/services/document/` decoupled from prompt engineering in `app/services/extraction/`.
+
+<!-- Updated AI service architecture notes -->
