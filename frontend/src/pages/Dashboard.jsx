@@ -297,3 +297,4 @@ export default function Dashboard() {
   );
 }
 
+// Dashboard empty-state and metrics polish
