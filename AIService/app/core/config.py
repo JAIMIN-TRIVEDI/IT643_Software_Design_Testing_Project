@@ -6,6 +6,8 @@ class Settings(BaseSettings):
     groq_model: str = "openai/gpt-oss-120b"
     tesseract_cmd: str | None = None
     ai_service_api_key: str | None = None
+    app_env: str = "development"
+    log_level: str = "INFO"
 
     model_config = SettingsConfigDict(
         env_file=(".env", "../backend/.env"),

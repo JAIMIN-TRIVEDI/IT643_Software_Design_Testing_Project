@@ -1,3 +1,4 @@
+import hmac
 import os
 from fastapi import Header, HTTPException, status
 from app.core.config import settings
@@ -23,7 +24,7 @@ def verify_ai_service_key(
     elif authorization and authorization.lower().startswith("bearer "):
         token = authorization[7:].strip()
 
-    if not token or token != expected_key.strip():
+    if not token or not hmac.compare_digest(token, expected_key.strip()):
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,
             detail="Unauthorized: Invalid or missing AI service authorization key."

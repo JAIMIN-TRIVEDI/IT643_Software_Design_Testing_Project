@@ -1,5 +1,6 @@
 from contextlib import asynccontextmanager
 from fastapi import FastAPI
+from app.core.config import settings
 from app.api.routes.resume import router as resume_router
 from app.api.routes.jd import router as jd_router
 from app.api.routes.rag import router as rag_router
@@ -35,5 +36,7 @@ def health_check():
     return {
         "status": "ok",
         "service": "prepbuddy-ai-service",
+        "version": app.version,
+        "environment": settings.app_env,
     }
 
