@@ -28,3 +28,4 @@ export default function EvaluationBanner({ evaluation }) {
     </div>
   );
 }
+// EvaluationBanner accessibility and feedback presentation
