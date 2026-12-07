@@ -126,3 +126,4 @@ module.exports = {
   authenticateToken
 };
 
+// Standardized 401/403 authentication error responses
