@@ -266,3 +266,4 @@ def generate_section_batch(
         questions=validated_questions,
         generation_version=1,
     )
+# Question batching & prompt context refinement
