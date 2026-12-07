@@ -351,3 +351,4 @@ Evaluate the complete interview now and generate the full JSON report."""
             evaluations=fallback_turns,
             source="fallback_batch",
         )
+# 5-dimension rubric bounds and evaluation validation
