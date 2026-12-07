@@ -14,3 +14,4 @@ export default function useInterviewTimer() {
 
   return secondsElapsed;
 }
+// Timer hook unmount cleanup
