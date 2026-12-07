@@ -68,3 +68,4 @@ def index_extracted_document(
         document_type=document_type,
     )
     return True, len(documents), computed_chunks
+# Document ingestion pipeline and RAG schema alignment
