@@ -214,3 +214,4 @@ export default function RoleCombobox({ value, onChange, hasError = false }) {
     </div>
   );
 }
+// RoleCombobox keyboard navigation and setup polish
