@@ -46,3 +46,4 @@ def seed_role_knowledge(force: bool = False) -> dict:
         "roles_seeded": seeded_roles,
         "total_chunks_added": total_chunks_added,
     }
+# Role-knowledge seeding and benchmark utilities
