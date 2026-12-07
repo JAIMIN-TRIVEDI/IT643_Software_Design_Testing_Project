@@ -17,7 +17,7 @@ flowchart TD
 
     subgraph Phase2["Phase 2: Semantic Chunking & Vector Storage"]
         Schemas --> Chunker[chunker.py: Smart Semantic Chunking]
-        Chunker --> Chroma[(ChromaDB: prep_nova Collection)]
+        Chunker --> Chroma[(ChromaDB: prepbuddy Collection)]
     end
 
     subgraph Phase3["Phase 3: Curated Role Knowledge Base"]
