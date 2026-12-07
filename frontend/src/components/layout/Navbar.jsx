@@ -304,3 +304,4 @@ export default function Navbar() {
     </nav>
   );
 }
+// Navbar accessibility and dropdown polish
