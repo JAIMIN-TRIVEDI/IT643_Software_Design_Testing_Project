@@ -83,3 +83,4 @@ async def extract_resume(
     finally:
         if os.path.exists(file_path):
             os.remove(file_path)
+# Resume FastAPI route OpenAPI alignment
