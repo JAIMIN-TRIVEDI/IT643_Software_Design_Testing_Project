@@ -255,3 +255,4 @@ const InterviewSessionSchema = new mongoose.Schema(
 
 module.exports = mongoose.model("InterviewSession", InterviewSessionSchema);
 
+// InterviewSession schema indexes and validation
