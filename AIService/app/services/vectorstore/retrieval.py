@@ -33,3 +33,4 @@ class RetrievalService:
             role=role,
             top_k=top_k,
         )
+# User-scoped metadata filtering for ChromaDB retrieval
