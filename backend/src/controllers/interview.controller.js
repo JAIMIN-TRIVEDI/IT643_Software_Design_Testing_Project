@@ -1059,3 +1059,4 @@ exports.getDeepgramVoiceToken = async (req, res, next) => {
 exports.finalizeSessionEvaluation = finalizeSessionEvaluation;
 exports.getOrGenerateSectionBatch = getOrGenerateSectionBatch;
 exports.advanceToNextPrimaryQuestion = advanceToNextPrimaryQuestion;
+// Standardized interview controller error forwarding
