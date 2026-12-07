@@ -712,3 +712,4 @@ export default function ResultsPage() {
     </WorkspaceLayout>
   );
 }
+// ResultsPage final responsive polish
