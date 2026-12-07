@@ -164,3 +164,5 @@ cd AIService
 - **Suite 2: Blueprint Planning & Slot Rotation**: Verifies slot objective progression and focus topic rotation across turns 1â€“3.
 - **Suite 3: In-Session Duplicate Detection**: Validates exact matches, high-overlap rephrasings, and semantic duplicates (cosine similarity) are caught while distinct questions pass.
 - **Suite 4: End-to-End Workflow Invocation**: Validates LangGraph graph execution, output schema compliance, and metadata preservation.
+
+<!-- QuestionGeneration pipeline workflow notes -->
