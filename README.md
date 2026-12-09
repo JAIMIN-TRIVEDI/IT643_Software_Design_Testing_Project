@@ -1,6 +1,6 @@
 # PrepBuddy
 
-**Live Deployment URL:** `[Pending Deployment: Add Vercel Frontend URL]` | **AI Service Health:** `https://ai-prepbuddy.duckdns.org/health`
+**Live Deployment URL:** `[https://prepbuddy-frontend.vercel.app]` | **AI Service Health:** `https://ai-prepbuddy.duckdns.org/health`
 
 PrepBuddy is an AI-powered mock interview simulator and technical preparation workspace featuring a Node.js/Express backend, MongoDB persistence, a Python FastAPI AI extraction & LangGraph microservice, and a responsive React frontend styled with modern SaaS design tokens.
 
